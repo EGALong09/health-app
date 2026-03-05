@@ -1,0 +1,37 @@
+@use "@/assets/styles/utils.scss" as *;
+
+/**
+ * 通用的次级页面顶部导航栏样式 (.nav-bar)
+ * 在需要的页面或组件中通过 @import 引入
+ */
+.nav-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: rpx(24) rpx(40);
+    padding-top: rpx(40);
+    background-color: #fff;
+    // 轻微投射阴影，增加层次感
+    box-shadow: 0 rpx(2) rpx(8) rgba(0, 0, 0, 0.05);
+
+    .nav-left, .nav-right {
+        width: rpx(60); // 左右等宽保证标题绝对居中
+        display: flex;
+        align-items: center;
+        @include clickable; // 此处复用了点击回馈
+    }
+
+    .nav-title {
+        flex: 1;
+        text-align: center;
+        font-size: rpx(44);
+        font-weight: 600;
+        color: #333;
+        margin: 0;
+    }
+}

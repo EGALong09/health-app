@@ -1,0 +1,50 @@
+@use "sass:math";
+
+@function rpx($n) {
+  // 100vw 代表屏幕总宽
+  // 750 代表设计稿总宽
+  // 这里的逻辑是：(数值 / 750) * 100vw
+  @return math.div($n, 7.5) * 1vw;
+}
+
+/* 举例：
+   rpx(750)  -> 编译成 100vw (满屏)
+   rpx(375)  -> 编译成 50vw  (半屏)
+   rpx(32)   -> 编译成 4.26vw (自适应的小字体)
+*/
+
+/**
+ * 移动端点击态反馈 + SCSS Mixin 复用
+ * 通用的"点击变深" mixin，配合 v-press 指令使用。
+ *
+ * 为什么不用 CSS :active？
+ *   移动端浏览器（包括 Chrome 手机模拟模式）会在检测到滚动时
+ *   自动取消 :active 状态，导致长按时效果一闪而过。
+ *   改用 v-press 指令通过 JS 监听 touchstart/mousedown 事件，
+ *   手动添加 .pressing class，完全掌控按下/松开的时机。
+ *
+ * 为什么用 mixin 而不是全局 class？
+ *   因为 Vue 的 scoped 样式会给选择器加上 [data-v-xxx] 属性，
+ *   导致全局定义的 .clickable:active 无法正确匹配 scoped 组件内的元素。
+ *   用 mixin 可以让 :active 样式编译到组件自己的 scoped CSS 里，100% 生效。
+ *
+ * 用法（两步）：
+ *   模板中：<div v-press class="my-card">
+ *   样式中：.my-card { @include clickable; }
+ */
+@mixin clickable {
+  // 松开时平滑恢复（0.15s 过渡动画）
+  transition:
+    filter 0.15s ease,
+    opacity 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+
+  // .pressing 由 v-press 指令在按下时添加，松开时移除
+  &.pressing {
+    // 按下时瞬间变暗，不走过渡
+    transition: none;
+    filter: brightness(0.95);
+    opacity: 0.9;
+  }
+}

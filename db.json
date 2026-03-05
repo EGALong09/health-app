@@ -1,0 +1,233 @@
+{
+  "users": [
+    {
+      "id": "13800138000",
+      "password": "Password123",
+      "name": "EGAC",
+      "token": "mock-token-default",
+      "avatar": "https://fastly.jsdelivr.net/npm/@vant/assets/cat.jpeg",
+      "region": "上海",
+      "birthday": "2002-09-20",
+      "gender": "女",
+      "height": 170
+    },
+    {
+      "id": "13123456789",
+      "password": "Xiao1111",
+      "name": "用户_6789",
+      "token": "mock-token-1771504126177",
+      "avatar": "https://fastly.jsdelivr.net/npm/@vant/assets/cat.jpeg",
+      "region": "未知",
+      "birthday": "",
+      "gender": ""
+    }
+  ],
+  "health_logs": [
+    {
+      "userId": "13800138000",
+      "date": "2026-02-27",
+      "weight": 65.5,
+      "bodyFat": 18.5,
+      "sleepTime": 6.5,
+      "sports": { "running": 40, "swimming": 0, "ball": 0 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-02-28",
+      "weight": 65.3,
+      "bodyFat": 18.4,
+      "sleepTime": 7.0,
+      "sports": { "running": 0, "swimming": 45, "ball": 0 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-03-01",
+      "weight": 65.2,
+      "bodyFat": 18.3,
+      "sleepTime": 8.0,
+      "sports": { "running": 30, "swimming": 0, "ball": 60 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-03-02",
+      "weight": 65.0,
+      "bodyFat": 18.2,
+      "sleepTime": 7.5,
+      "sports": { "running": 25, "swimming": 30, "ball": 0 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-03-03",
+      "weight": 64.8,
+      "bodyFat": 18.1,
+      "sleepTime": 6.0,
+      "sports": { "running": 0, "swimming": 0, "ball": 90 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-03-04",
+      "weight": 64.9,
+      "bodyFat": 18.2,
+      "sleepTime": 7.8,
+      "sports": { "running": 35, "swimming": 20, "ball": 0 }
+    },
+    {
+      "userId": "13800138000",
+      "date": "2026-03-05",
+      "weight": 65.0,
+      "bodyFat": 18.3,
+      "sleepTime": 7.5,
+      "sports": { "running": 30, "swimming": 0, "ball": 60 }
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "秋季养生：如何科学贴秋膘",
+      "summary": "进入秋季，人体需要储备能量以应对即将到来的严冬。科学饮食才是关键。",
+      "content": "## 什么是贴秋膘\n\n进入秋季后，气温逐渐降低，人体的基础代谢率会有所上升，需要更多的能量来维持体温。这就是传统上\"贴秋膘\"的由来。\n\n## 科学贴秋膘的方法\n\n### 1. 优质蛋白质\n\n选择鱼肉、鸡胸肉、豆制品等优质蛋白来源，避免过多摄入红肉和加工食品。\n\n### 2. 适量增加碳水\n\n秋冬季节可以适当增加碳水化合物的摄入，如红薯、芋头、南瓜等粗粮。\n\n### 3. 补充维生素\n\n秋季干燥，多吃富含维生素A和维生素C的蔬果：\n\n- 🥕 胡萝卜\n- 🍊 柑橘类水果\n- 🥬 深色蔬菜\n\n> 记住：贴秋膘不等于暴饮暴食，科学饮食才能真正增强体质！",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-1.jpeg",
+      "loveNum": 128,
+      "isRecommend": true
+    },
+    {
+      "id": 2,
+      "title": "每天跑步5公里，身体会发生什么变化",
+      "summary": "坚持跑步是提升心肺功能最有效的运动之一。来看看持续跑步30天后身体的惊人变化。",
+      "content": "## 跑步的好处\n\n跑步是一项全身性的有氧运动，坚持跑步可以带来以下好处：\n\n### 心肺功能提升\n\n持续2周后，静息心率会下降5-10次/分钟，爬楼梯不再气喘。\n\n### 体重管理\n\n每天5公里大约消耗 **300-400 千卡** 热量，一个月约减少1-2kg脂肪。\n\n### 精神状态改善\n\n跑步会释放内啡肽（\"快乐激素\"），有效缓解焦虑和抑郁情绪。\n\n## 注意事项\n\n1. 循序渐进，不要一开始就跑5公里\n2. 选择合适的跑鞋，保护膝关节\n3. 跑后拉伸不能少\n4. 注意补水和营养补充",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-2.jpeg",
+      "loveNum": 256,
+      "isRecommend": true
+    },
+    {
+      "id": 3,
+      "title": "深度睡眠：提高睡眠质量的8个方法",
+      "summary": "睡眠质量直接影响第二天的精神状态和工作效率。掌握这些技巧，让你拥有婴儿般的深度睡眠。",
+      "content": "## 为什么深度睡眠很重要\n\n深度睡眠（NREM第三阶段）是身体修复和记忆巩固的关键时期。成年人每晚需要 **1.5-2小时** 的深度睡眠。\n\n## 提高睡眠质量的方法\n\n### 1. 固定作息时间\n每天同一时间入睡和起床，包括周末。\n\n### 2. 睡前1小时远离屏幕\n蓝光会抑制褪黑素分泌，影响入睡。\n\n### 3. 控制卧室温度\n最佳睡眠温度为 **18-22°C**。\n\n### 4. 避免睡前摄入咖啡因\n下午2点后不要喝咖啡或浓茶。\n\n### 5. 适度运动\n白天进行30分钟中等强度运动，但睡前3小时避免剧烈运动。\n\n### 6. 冥想放松\n睡前10分钟的深呼吸或冥想可有效降低入睡时间。\n\n### 7. 避免长时间午睡\n午睡控制在20-30分钟以内。\n\n### 8. 创造舒适的睡眠环境\n使用遮光窗帘、耳塞，保持安静黑暗的环境。",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-3.jpeg",
+      "loveNum": 189,
+      "isRecommend": true
+    },
+    {
+      "id": 4,
+      "title": "游泳对身体的10大好处",
+      "summary": "游泳被誉为运动之王，是一项对关节友好的全身运动。",
+      "content": "## 游泳的好处\n\n### 1. 全身肌肉参与\n游泳时全身80%以上的肌肉都在运动。\n\n### 2. 关节友好\n水的浮力减少了关节承受的压力。\n\n### 3. 心肺功能\n游泳能有效提高心肺耐力。\n\n### 4. 燃脂效率高\n每小时消耗 **400-700千卡**。\n\n### 5. 改善体态\n游泳有助于矫正不良姿势。",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-4.jpeg",
+      "loveNum": 95,
+      "isRecommend": false
+    },
+    {
+      "id": 5,
+      "title": "健康饮水指南：每天喝多少水最合适",
+      "summary": "人体约60%由水组成，正确的饮水习惯对健康至关重要。",
+      "content": "## 每天需要喝多少水\n\n一般成年人每天需要 **1500-2000毫升** 水分摄入。但这个数值会因为体重、活动量和气候而有所不同。\n\n## 正确的饮水方式\n\n1. 少量多次，不要一次性大量饮水\n2. 晨起一杯温水，唤醒身体\n3. 运动前中后都要补水\n4. 不要等到口渴才喝水",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/leaf.jpeg",
+      "loveNum": 67,
+      "isRecommend": false
+    },
+    {
+      "id": 6,
+      "title": "办公族必做的5组拉伸动作",
+      "summary": "久坐办公容易导致肩颈酸痛、腰背不适。这5组拉伸动作帮你缓解疲劳。",
+      "content": "## 久坐的危害\n\n长期久坐会导致：\n- 颈椎病\n- 腰椎间盘突出\n- 肌肉萎缩\n- 血液循环不良\n\n## 推荐拉伸动作\n\n### 1. 颈部环绕\n缓慢转动头部，左右各5次。\n\n### 2. 肩部拉伸\n双手交叉向上举，拉伸肩部和背部。\n\n### 3. 猫牛式\n四点跪姿，交替弓背和塌腰。\n\n### 4. 髋屈肌拉伸\n弓步姿势，感受髋部前侧拉伸。\n\n### 5. 坐姿转体\n坐在椅子上，身体左右旋转。\n\n> 建议：每隔1小时起来做一组，每个动作保持15-30秒。",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/ipad.jpeg",
+      "loveNum": 142,
+      "isRecommend": false
+    },
+    {
+      "id": 7,
+      "title": "BMI指数详解：如何科学评估体重",
+      "summary": "BMI是衡量体重是否健康的常用指标，但它并非万能的标准。",
+      "content": "## 什么是BMI\n\nBMI（Body Mass Index）= 体重(kg) ÷ 身高(m)²\n\n## BMI分级标准（中国标准）\n\n| 分类 | BMI范围 |\n|------|--------|\n| 偏瘦 | < 18.5 |\n| 正常 | 18.5 - 23.9 |\n| 超重 | 24.0 - 27.9 |\n| 肥胖 | ≥ 28.0 |\n\n## BMI的局限性\n\nBMI不能区分肌肉和脂肪的比例。一个健身达人可能BMI偏高，但体脂率很低，实际上非常健康。\n\n建议结合 **体脂率** 和 **腰围** 一起评估。",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-1.jpeg",
+      "loveNum": 203,
+      "isRecommend": false
+    },
+    {
+      "id": 8,
+      "title": "球类运动对心理健康的积极影响",
+      "summary": "篮球、羽毛球等球类运动不仅锻炼身体，更是缓解压力的利器。",
+      "content": "## 球类运动的独特优势\n\n与静态运动不同，球类运动具有**社交属性**，能同时满足身体和心理的需求。\n\n### 减压效果\n运动时大脑释放内啡肽和血清素，有效对抗焦虑。\n\n### 社交连接\n团队运动增强归属感和社交能力。\n\n### 反应能力\n快速的场上决策提升大脑认知功能。\n\n## 推荐的球类运动\n\n- 🏸 羽毛球：对场地要求低，容易上手\n- 🏀 篮球：全身运动，消耗大\n- ⚽ 足球：团队协作，趣味性强\n- 🎾 网球：提升专注力和协调性",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-2.jpeg",
+      "loveNum": 78,
+      "isRecommend": false
+    },
+    {
+      "id": 9,
+      "title": "如何制定适合自己的运动计划",
+      "summary": "运动不是越多越好，科学的运动计划才能事半功倍。",
+      "content": "## 运动计划的基本原则\n\n### FITT原则\n\n- **F（Frequency）频率**：每周3-5次\n- **I（Intensity）强度**：中等强度为主\n- **T（Time）时间**：每次30-60分钟\n- **T（Type）类型**：有氧+无氧结合\n\n## 一周运动计划示例\n\n| 星期 | 运动内容 | 时长 |\n|------|---------|------|\n| 一 | 慢跑 | 30min |\n| 二 | 力量训练 | 45min |\n| 三 | 休息 | - |\n| 四 | 游泳 | 40min |\n| 五 | 球类运动 | 60min |\n| 六 | 瑜伽 | 30min |\n| 日 | 休息/散步 | - |",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-3.jpeg",
+      "loveNum": 167,
+      "isRecommend": false
+    },
+    {
+      "id": 10,
+      "title": "冬季运动注意事项",
+      "summary": "冬季运动需要特别注意保暖和热身，避免运动损伤。",
+      "content": "## 冬季运动的特殊性\n\n低温环境下运动需要注意以下几点：\n\n### 1. 充分热身\n冬天肌肉和关节较僵硬，热身时间应延长到 **10-15分钟**。\n\n### 2. 分层穿衣\n- 内层：速干面料，吸汗透气\n- 中层：保暖抓绒\n- 外层：防风防水\n\n### 3. 注意呼吸\n冷空气刺激气管，建议用鼻子吸气、嘴巴呼气。\n\n### 4. 及时补水\n冬天出汗不明显，但实际水分流失不少。\n\n### 5. 运动后保暖\n运动后立即更换干燥衣物，防止感冒。",
+      "cover": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-4.jpeg",
+      "loveNum": 89,
+      "isRecommend": false
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "title": "智能体脂秤 Pro",
+      "desc": "精准测量20项身体数据",
+      "price": 199,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/ipad.jpeg"
+    },
+    {
+      "id": 102,
+      "title": "运动护膝（一对装）",
+      "desc": "专业级防护，减少半月板磨损",
+      "price": 59,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/leaf.jpeg"
+    },
+    {
+      "id": 103,
+      "title": "瑜伽垫加厚款",
+      "desc": "10mm加厚，环保TPE材质",
+      "price": 89,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-1.jpeg"
+    },
+    {
+      "id": 104,
+      "title": "运动水壶 750ml",
+      "desc": "Tritan材质，弹盖设计",
+      "price": 39,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-2.jpeg"
+    },
+    {
+      "id": 105,
+      "title": "筋膜枪 迷你版",
+      "desc": "4档可调，深层肌肉放松",
+      "price": 299,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-3.jpeg"
+    },
+    {
+      "id": 106,
+      "title": "跑步腰包",
+      "desc": "轻巧贴身，不晃动",
+      "price": 35,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/apple-4.jpeg"
+    },
+    {
+      "id": 107,
+      "title": "弹力阻力带套装",
+      "desc": "5种阻力等级，居家健身必备",
+      "price": 49,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/ipad.jpeg"
+    },
+    {
+      "id": 108,
+      "title": "智能运动手环",
+      "desc": "心率监测+睡眠追踪+消息提醒",
+      "price": 159,
+      "image": "https://fastly.jsdelivr.net/npm/@vant/assets/leaf.jpeg"
+    }
+  ]
+}
